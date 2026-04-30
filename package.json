@@ -8,7 +8,7 @@
   "scripts": {
     "start": "element-start",
     "build": "element-build",
-    "test": "node --experimental-vm-modules --disable-warning=ExperimentalWarning ./node_modules/jest/bin/jest --no-cache"
+    "test": "vitest run"
   },
   "repository": {
     "type": "git",
@@ -21,9 +21,12 @@
   },
   "homepage": "https://github.com/Pictogrammers/Element-Hello-World#readme",
   "devDependencies": {
+    "@babel/plugin-proposal-decorators": "^7.29.0",
     "@pictogrammers/element": "0.0.74",
     "@pictogrammers/element-esbuild": "^0.0.30",
-    "@pictogrammers/element-jest": "^0.1.10",
-    "typescript": "^5.9.3"
+    "@rollup/plugin-babel": "^7.0.0",
+    "jsdom": "^29.1.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
   }
 }
