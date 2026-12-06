@@ -22,8 +22,8 @@
   "homepage": "https://github.com/Pictogrammers/Element-Hello-World#readme",
   "devDependencies": {
     "@babel/plugin-proposal-decorators": "^7.29.7",
-    "@pictogrammers/element": "0.0.85",
-    "@pictogrammers/element-esbuild": "^0.0.31",
+    "@pictogrammers/element": "0.0.88",
+    "@pictogrammers/element-esbuild": "^0.0.34",
     "@rollup/plugin-babel": "^7.1.0",
     "jsdom": "^30.0.1",
     "typescript": "^7.0.2",
